@@ -1,7 +1,7 @@
-// 自动生成于 2026-11-28T19:01:53.019Z，运行 node tools/update-data.mjs 更新
+// 自动生成于 2026-11-29T00:33:40.586Z，运行 node tools/update-data.mjs 更新
 window.WC_DATA = {
  "placeholder": false,
- "lastUpdated": "2026-11-28T19:01:53.019Z",
+ "lastUpdated": "2026-11-29T00:33:40.586Z",
  "source": "fixturedownload.com",
  "teams": {
   "MEX": {
