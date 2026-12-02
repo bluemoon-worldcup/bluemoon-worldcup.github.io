@@ -1,7 +1,7 @@
-// 自动生成于 2026-12-01T05:20:49.351Z，运行 node tools/update-data.mjs 更新
+// 自动生成于 2026-12-02T00:05:46.509Z，运行 node tools/update-data.mjs 更新
 module.exports = {
  "placeholder": false,
- "lastUpdated": "2026-12-01T05:20:49.351Z",
+ "lastUpdated": "2026-12-02T00:05:46.509Z",
  "source": "fixturedownload.com",
  "teams": {
   "MEX": {
@@ -814,20 +814,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-14T20:00:00Z",
    "venue": "AT&T体育场",
-   "city": "阿灵顿(达拉斯)",
-   "stats": {
-    "ake": {
-     "min": 9,
-     "g": 0,
-     "a": 0
-    },
-    "reijnders": {
-     "r": 6.8,
-     "min": 70,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "阿灵顿(达拉斯)"
   },
   {
    "no": 9,
@@ -875,15 +862,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-15T16:00:00Z",
    "venue": "梅赛德斯-奔驰体育场",
-   "city": "亚特兰大",
-   "stats": {
-    "rodri": {
-     "r": 7.8,
-     "min": 87,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "亚特兰大"
   },
   {
    "no": 16,
@@ -899,27 +878,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-15T19:00:00Z",
    "venue": "流明球场",
-   "city": "西雅图",
-   "stats": {
-    "doku": {
-     "r": 6.4,
-     "min": 86,
-     "g": 0,
-     "a": 0
-    },
-    "kdb": {
-     "r": 7,
-     "min": 86,
-     "g": 0,
-     "a": 0
-    },
-    "marmoush": {
-     "r": 7.2,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "西雅图"
   },
   {
    "no": 13,
@@ -967,14 +926,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-16T19:00:00Z",
    "venue": "大都会人寿体育场",
-   "city": "纽约(东卢瑟福)",
-   "stats": {
-    "cherki": {
-     "min": 3,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "纽约(东卢瑟福)"
   },
   {
    "no": 18,
@@ -990,15 +942,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-16T22:00:00Z",
    "venue": "吉列体育场",
-   "city": "波士顿(福克斯堡)",
-   "stats": {
-    "haaland": {
-     "r": 9.2,
-     "min": 90,
-     "g": 2,
-     "a": 0
-    }
-   }
+   "city": "波士顿(福克斯堡)"
   },
   {
    "no": 19,
@@ -1014,15 +958,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-17T01:00:00Z",
    "venue": "箭头体育场",
-   "city": "堪萨斯城",
-   "stats": {
-    "aitnouri": {
-     "r": 6.3,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "堪萨斯城"
   },
   {
    "no": 20,
@@ -1054,15 +990,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-17T17:00:00Z",
    "venue": "NRG体育场",
-   "city": "休斯顿",
-   "stats": {
-    "bernardo": {
-     "r": 5.7,
-     "min": 45,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "休斯顿"
   },
   {
    "no": 22,
@@ -1078,38 +1006,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-17T20:00:00Z",
    "venue": "AT&T体育场",
-   "city": "阿灵顿(达拉斯)",
-   "stats": {
-    "guehi": {
-     "min": 3,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "r": 6.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "stones": {
-     "r": 6.5,
-     "min": 87,
-     "g": 0,
-     "a": 0
-    },
-    "gvardiol": {
-     "r": 5.7,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "kovacic": {
-     "r": 6.8,
-     "min": 32,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "阿灵顿(达拉斯)"
   },
   {
    "no": 21,
@@ -1125,15 +1022,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-17T23:00:00Z",
    "venue": "BMO球场",
-   "city": "多伦多",
-   "stats": {
-    "semenyo": {
-     "r": 6.6,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "多伦多"
   },
   {
    "no": 24,
@@ -1149,15 +1038,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-18T02:00:00Z",
    "venue": "阿兹特克体育场",
-   "city": "墨西哥城",
-   "stats": {
-    "khusanov": {
-     "r": 5.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "墨西哥城"
   },
   {
    "no": 25,
@@ -1301,15 +1182,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-20T17:00:00Z",
    "venue": "NRG体育场",
-   "city": "休斯顿",
-   "stats": {
-    "reijnders": {
-     "r": 6.1,
-     "min": 59,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "休斯顿"
   },
   {
    "no": 33,
@@ -1373,15 +1246,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-21T16:00:00Z",
    "venue": "梅赛德斯-奔驰体育场",
-   "city": "亚特兰大",
-   "stats": {
-    "rodri": {
-     "r": 8.3,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "亚特兰大"
   },
   {
    "no": 39,
@@ -1397,15 +1262,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-21T19:00:00Z",
    "venue": "SoFi体育场",
-   "city": "洛杉矶",
-   "stats": {
-    "kdb": {
-     "r": 7.5,
-     "min": 87,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "洛杉矶"
   },
   {
    "no": 37,
@@ -1437,15 +1294,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-22T01:00:00Z",
    "venue": "BC Place体育馆",
-   "city": "温哥华",
-   "stats": {
-    "marmoush": {
-     "r": 7.4,
-     "min": 76,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "温哥华"
   },
   {
    "no": 43,
@@ -1477,15 +1326,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-22T21:00:00Z",
    "venue": "林肯金融球场",
-   "city": "费城",
-   "stats": {
-    "cherki": {
-     "r": 6.9,
-     "min": 22,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "费城"
   },
   {
    "no": 41,
@@ -1501,15 +1342,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-23T00:00:00Z",
    "venue": "大都会人寿体育场",
-   "city": "纽约(东卢瑟福)",
-   "stats": {
-    "haaland": {
-     "r": 9,
-     "min": 90,
-     "g": 2,
-     "a": 0
-    }
-   }
+   "city": "纽约(东卢瑟福)"
   },
   {
    "no": 44,
@@ -1525,15 +1358,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-23T03:00:00Z",
    "venue": "李维斯体育场",
-   "city": "旧金山湾区",
-   "stats": {
-    "aitnouri": {
-     "r": 7.9,
-     "min": 85,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "旧金山湾区"
   },
   {
    "no": 47,
@@ -1549,27 +1374,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-23T17:00:00Z",
    "venue": "NRG体育场",
-   "city": "休斯顿",
-   "stats": {
-    "dias": {
-     "r": 7.7,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "bernardo": {
-     "r": 6.4,
-     "min": 14,
-     "g": 0,
-     "a": 0
-    },
-    "khusanov": {
-     "r": 5.5,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "休斯顿"
   },
   {
    "no": 45,
@@ -1585,27 +1390,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-23T20:00:00Z",
    "venue": "吉列体育场",
-   "city": "波士顿(福克斯堡)",
-   "stats": {
-    "guehi": {
-     "r": 8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "r": 6.7,
-     "min": 24,
-     "g": 0,
-     "a": 0
-    },
-    "semenyo": {
-     "r": 5.7,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "波士顿(福克斯堡)"
   },
   {
    "no": 46,
@@ -1621,21 +1406,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-23T23:00:00Z",
    "venue": "BMO球场",
-   "city": "多伦多",
-   "stats": {
-    "gvardiol": {
-     "r": 6.9,
-     "min": 45,
-     "g": 0,
-     "a": 0
-    },
-    "kovacic": {
-     "r": 6.6,
-     "min": 72,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "多伦多"
   },
   {
    "no": 48,
@@ -1811,21 +1582,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-25T23:00:00Z",
    "venue": "箭头体育场",
-   "city": "堪萨斯城",
-   "stats": {
-    "ake": {
-     "r": 7.6,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "reijnders": {
-     "r": 8.5,
-     "min": 72,
-     "g": 0,
-     "a": 1
-    }
-   }
+   "city": "堪萨斯城"
   },
   {
    "no": 59,
@@ -1873,15 +1630,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-26T19:00:00Z",
    "venue": "吉列体育场",
-   "city": "波士顿(福克斯堡)",
-   "stats": {
-    "cherki": {
-     "r": 6.3,
-     "min": 25,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "波士顿(福克斯堡)"
   },
   {
    "no": 62,
@@ -1929,15 +1678,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T00:00:00Z",
    "venue": "阿克伦体育场",
-   "city": "瓜达拉哈拉",
-   "stats": {
-    "rodri": {
-     "r": 7.2,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "瓜达拉哈拉"
   },
   {
    "no": 63,
@@ -1953,15 +1694,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T03:00:00Z",
    "venue": "流明球场",
-   "city": "西雅图",
-   "stats": {
-    "marmoush": {
-     "r": 6.5,
-     "min": 45,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "西雅图"
   },
   {
    "no": 64,
@@ -1977,21 +1710,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T03:00:00Z",
    "venue": "BC Place体育馆",
-   "city": "温哥华",
-   "stats": {
-    "doku": {
-     "r": 7.3,
-     "min": 56,
-     "g": 0,
-     "a": 0
-    },
-    "kdb": {
-     "r": 8.6,
-     "min": 72,
-     "g": 1,
-     "a": 0
-    }
-   }
+   "city": "温哥华"
   },
   {
    "no": 67,
@@ -2007,21 +1726,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T21:00:00Z",
    "venue": "大都会人寿体育场",
-   "city": "纽约(东卢瑟福)",
-   "stats": {
-    "guehi": {
-     "r": 7.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "r": 7.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "纽约(东卢瑟福)"
   },
   {
    "no": 68,
@@ -2037,26 +1742,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T21:00:00Z",
    "venue": "林肯金融球场",
-   "city": "费城",
-   "stats": {
-    "gvardiol": {
-     "min": 2,
-     "g": 0,
-     "a": 0
-    },
-    "kovacic": {
-     "r": 7.5,
-     "min": 78,
-     "g": 0,
-     "a": 1
-    },
-    "semenyo": {
-     "r": 5.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "费城"
   },
   {
    "no": 71,
@@ -2072,20 +1758,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T23:30:00Z",
    "venue": "硬石体育场",
-   "city": "迈阿密",
-   "stats": {
-    "dias": {
-     "r": 7.4,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "nunes": {
-     "min": 1,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "迈阿密"
   },
   {
    "no": 72,
@@ -2101,15 +1774,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-27T23:30:00Z",
    "venue": "梅赛德斯-奔驰体育场",
-   "city": "亚特兰大",
-   "stats": {
-    "khusanov": {
-     "r": 6.3,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "亚特兰大"
   },
   {
    "no": 69,
@@ -2125,15 +1790,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-28T02:00:00Z",
    "venue": "箭头体育场",
-   "city": "堪萨斯城",
-   "stats": {
-    "aitnouri": {
-     "r": 6.5,
-     "min": 19,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "堪萨斯城"
   },
   {
    "no": 70,
@@ -2213,15 +1870,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-30T01:00:00Z",
    "venue": "BBVA体育场",
-   "city": "蒙特雷",
-   "stats": {
-    "ake": {
-     "r": 6.7,
-     "min": 71,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "蒙特雷"
   },
   {
    "no": 78,
@@ -2237,15 +1886,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-30T17:00:00Z",
    "venue": "AT&T体育场",
-   "city": "阿灵顿(达拉斯)",
-   "stats": {
-    "haaland": {
-     "r": 7.8,
-     "min": 90,
-     "g": 1,
-     "a": 0
-    }
-   }
+   "city": "阿灵顿(达拉斯)"
   },
   {
    "no": 77,
@@ -2261,14 +1902,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-06-30T21:00:00Z",
    "venue": "大都会人寿体育场",
-   "city": "纽约(东卢瑟福)",
-   "stats": {
-    "cherki": {
-     "min": 5,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "纽约(东卢瑟福)"
   },
   {
    "no": 79,
@@ -2300,26 +1934,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-01T16:00:00Z",
    "venue": "梅赛德斯-奔驰体育场",
-   "city": "亚特兰大",
-   "stats": {
-    "guehi": {
-     "r": 7.3,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "r": 7,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "stones": {
-     "min": 1,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "亚特兰大"
   },
   {
    "no": 82,
@@ -2335,21 +1950,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-01T20:00:00Z",
    "venue": "流明球场",
-   "city": "西雅图",
-   "stats": {
-    "doku": {
-     "r": 6.8,
-     "min": 56,
-     "g": 0,
-     "a": 0
-    },
-    "kdb": {
-     "r": 7,
-     "min": 56,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "西雅图"
   },
   {
    "no": 81,
@@ -2381,15 +1982,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-02T19:00:00Z",
    "venue": "SoFi体育场",
-   "city": "洛杉矶",
-   "stats": {
-    "rodri": {
-     "r": 8.2,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "洛杉矶"
   },
   {
    "no": 83,
@@ -2405,32 +1998,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-02T23:00:00Z",
    "venue": "BMO球场",
-   "city": "多伦多",
-   "stats": {
-    "dias": {
-     "r": 7.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "bernardo": {
-     "r": 6.1,
-     "min": 28,
-     "g": 0,
-     "a": 0
-    },
-    "gvardiol": {
-     "min": 1,
-     "g": 0,
-     "a": 0
-    },
-    "kovacic": {
-     "r": 6.9,
-     "min": 89,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "多伦多"
   },
   {
    "no": 85,
@@ -2446,15 +2014,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-03T03:00:00Z",
    "venue": "BC Place体育馆",
-   "city": "温哥华",
-   "stats": {
-    "aitnouri": {
-     "r": 7.5,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "温哥华"
   },
   {
    "no": 88,
@@ -2470,15 +2030,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-03T18:00:00Z",
    "venue": "AT&T体育场",
-   "city": "阿灵顿(达拉斯)",
-   "stats": {
-    "marmoush": {
-     "r": 6.5,
-     "min": 105,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "阿灵顿(达拉斯)"
   },
   {
    "no": 86,
@@ -2510,15 +2062,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-04T01:30:00Z",
    "venue": "箭头体育场",
-   "city": "堪萨斯城",
-   "stats": {
-    "semenyo": {
-     "r": 6.6,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "堪萨斯城"
   },
   {
    "no": 90,
@@ -2550,14 +2094,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-04T21:00:00Z",
    "venue": "林肯金融球场",
-   "city": "费城",
-   "stats": {
-    "cherki": {
-     "min": 6,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "费城"
   },
   {
    "no": 91,
@@ -2573,15 +2110,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-05T20:00:00Z",
    "venue": "大都会人寿体育场",
-   "city": "纽约(东卢瑟福)",
-   "stats": {
-    "haaland": {
-     "r": 8.8,
-     "min": 90,
-     "g": 2,
-     "a": 0
-    }
-   }
+   "city": "纽约(东卢瑟福)"
   },
   {
    "no": 92,
@@ -2597,27 +2126,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-06T01:00:00Z",
    "venue": "阿兹特克体育场",
-   "city": "墨西哥城",
-   "stats": {
-    "guehi": {
-     "r": 7.2,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "r": 6.6,
-     "min": 74,
-     "g": 0,
-     "a": 0
-    },
-    "stones": {
-     "r": 6.4,
-     "min": 33,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "墨西哥城"
   },
   {
    "no": 93,
@@ -2633,26 +2142,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-06T19:00:00Z",
    "venue": "AT&T体育场",
-   "city": "阿灵顿(达拉斯)",
-   "stats": {
-    "dias": {
-     "r": 6.4,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "bernardo": {
-     "min": 7,
-     "g": 0,
-     "a": 0
-    },
-    "rodri": {
-     "r": 8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "阿灵顿(达拉斯)"
   },
   {
    "no": 94,
@@ -2668,15 +2158,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-07T00:00:00Z",
    "venue": "流明球场",
-   "city": "西雅图",
-   "stats": {
-    "doku": {
-     "r": 6.5,
-     "min": 23,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "西雅图"
   },
   {
    "no": 95,
@@ -2692,15 +2174,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-07T16:00:00Z",
    "venue": "梅赛德斯-奔驰体育场",
-   "city": "亚特兰大",
-   "stats": {
-    "marmoush": {
-     "r": 6.1,
-     "min": 10,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "亚特兰大"
   },
   {
    "no": 96,
@@ -2748,27 +2222,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-10T19:00:00Z",
    "venue": "SoFi体育场",
-   "city": "洛杉矶",
-   "stats": {
-    "rodri": {
-     "r": 7.8,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "doku": {
-     "r": 7,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "kdb": {
-     "r": 6.7,
-     "min": 86,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "洛杉矶"
   },
   {
    "no": 99,
@@ -2784,33 +2238,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-11T21:00:00Z",
    "venue": "硬石体育场",
-   "city": "迈阿密",
-   "stats": {
-    "haaland": {
-     "r": 6.4,
-     "min": 105,
-     "g": 0,
-     "a": 0
-    },
-    "guehi": {
-     "r": 6.8,
-     "min": 120,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "r": 7.3,
-     "min": 86,
-     "g": 0,
-     "a": 0
-    },
-    "stones": {
-     "r": 7.2,
-     "min": 120,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "迈阿密"
   },
   {
    "no": 100,
@@ -2842,21 +2270,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-14T19:00:00Z",
    "venue": "AT&T体育场",
-   "city": "阿灵顿(达拉斯)",
-   "stats": {
-    "cherki": {
-     "r": 6.8,
-     "min": 18,
-     "g": 0,
-     "a": 0
-    },
-    "rodri": {
-     "r": 7.5,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "阿灵顿(达拉斯)"
   },
   {
    "no": 102,
@@ -2872,26 +2286,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-15T19:00:00Z",
    "venue": "梅赛德斯-奔驰体育场",
-   "city": "亚特兰大",
-   "stats": {
-    "guehi": {
-     "r": 6.3,
-     "min": 90,
-     "g": 0,
-     "a": 0
-    },
-    "oreilly": {
-     "min": 8,
-     "g": 0,
-     "a": 0
-    },
-    "stones": {
-     "r": 6.3,
-     "min": 89,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "亚特兰大"
   },
   {
    "no": 103,
@@ -2907,21 +2302,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-18T21:00:00Z",
    "venue": "硬石体育场",
-   "city": "迈阿密",
-   "stats": {
-    "cherki": {
-     "r": 6.2,
-     "min": 45,
-     "g": 0,
-     "a": 0
-    },
-    "guehi": {
-     "r": 7.4,
-     "min": 89,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "迈阿密"
   },
   {
    "no": 104,
@@ -2937,15 +2318,7 @@ module.exports = {
    "status": "finished",
    "utc": "2026-07-19T19:00:00Z",
    "venue": "大都会人寿体育场",
-   "city": "纽约(东卢瑟福)",
-   "stats": {
-    "rodri": {
-     "r": 8.2,
-     "min": 99,
-     "g": 0,
-     "a": 0
-    }
-   }
+   "city": "纽约(东卢瑟福)"
   }
  ]
 }
