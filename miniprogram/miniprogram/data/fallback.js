@@ -1,7 +1,7 @@
-// 自动生成于 2026-12-21T23:56:38.252Z，运行 node tools/update-data.mjs 更新
+// 自动生成于 2026-12-22T05:23:27.070Z，运行 node tools/update-data.mjs 更新
 module.exports = {
  "placeholder": false,
- "lastUpdated": "2026-12-21T23:56:38.252Z",
+ "lastUpdated": "2026-12-22T05:23:27.070Z",
  "source": "fixturedownload.com",
  "teams": {
   "MEX": {
